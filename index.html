@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Fundo-Mágico</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto+Mono&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="./src/css/reset.css">
+    <link rel="stylesheet" href="./src/css/estilo.css">
+    <link rel="stylesheet" href="./src/css/responsivo.css">
+
+
+<body>
+    <header Class="header">
+        <h1>GERE SEU BACKGROUND MÁGICO AQUI</h1>
+        <p Class="subtitle">
+            Transforme suas ideias em backgrounds incríveis com o poder da IA.
+            Descreva o que você imagina e veja a magia acontercer!
+        </p>
+    </header>
+    <main Class="container">
+        <section Class="card main-card">
+            <h2 class="card-header">Descreva o background que você deseja !</h2>
+
+            <form Class="form-group">
+                <textarea id="description"
+                    placeholder="Ex: Um gradiente suave nas tonalidades vermelho e amarelo"></textarea>
+
+                <button id="generate-btn" Class="btn-magic">
+                    <span>Gerar Background Mágico</span>
+                </button>
+            </form>
+        </section>
+
+        <section id="preview-section" Class="preview-card"></section>
+
+        <section id="code-output" Class="code-grid">
+            <div Class="card code-card">
+                <h3 Class="code-title">Código HTML</h3>
+                <pre id="html-code" Class="code-block"></pre>
+            </div>
+            <div Class="card code-card">
+                <h3 Class="code-title">Código CSS</h3>
+                <pre id="css-code" Class="code-block"></pre>
+            </div>
+        </section>
+    </main>
+    <script src="./src/js/index.js"></script>
+</body>
+
+</html>
